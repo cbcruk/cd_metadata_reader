@@ -1,0 +1,51 @@
+{
+  "name": "cd-metadata-reader",
+  "version": "1.0.0",
+  "description": "CD 음악 메타데이터 리더 - 오디오 파일 메타데이터 읽기, MusicBrainz 연동",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "bin": {
+    "cd-metadata": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/cli.ts",
+    "start": "node dist/cli.js",
+    "test": "vitest",
+    "test:run": "vitest run",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "cd",
+    "metadata",
+    "music",
+    "audio",
+    "musicbrainz",
+    "id3",
+    "flac",
+    "mp3"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "commander": "^14.0.2",
+    "music-metadata": "^11.10.3",
+    "musicbrainz-api": "^0.27.1"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.3",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.16"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
